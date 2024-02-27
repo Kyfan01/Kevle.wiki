@@ -1,7 +1,6 @@
 # Database Schema and Backend Routes
 ## Database Schema
-
-![Kevle](https://github.com/Kyfan01/Kevle/assets/143466218/92b5ebe9-b0c4-4f40-920f-085d2e288005)
+![Kevle (1)](https://github.com/Kyfan01/Kevle/assets/143466218/f27bc050-62cb-4995-9712-654f2ff83513)
 
 ## Backend Routes
 
