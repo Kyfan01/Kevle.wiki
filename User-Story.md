@@ -10,7 +10,7 @@
             * So that I can try again without needing to refill forms I entered valid data into.
 ## Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-    * When I'm on the /login page:
+    * When I'm on the `/login` page:
         * I would like to be able to enter my email and password on a clearly laid out form.
         * I would like the website to log me in upon successful completion of the log-in form.
             * So that I can seamlessly access the site's functionality
@@ -18,8 +18,8 @@
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
 ## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-    * When I'm on either the /signup or /login pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on either the `/signup` or `/login` pages:
         * I can click on a Demo User button to log me in and allow me access as a normal user.
             * So that I can test the site's features and functionality without needing to stop and enter credentials.
 ## Log Out
@@ -33,20 +33,20 @@
 
 ## Viewing Connections Games
 * As an unregistered and unauthorized user, I want to be see any existing Connections games
-    * While on the /connections page:
+    * While on the `/connections` page:
         * I can view titles and links to all created Connections games.
-    * While on the /connections/:connections_id page:
+    * While on the `/connections/:connections_id` page:
         * I can see and play the Connections game itself
 
 ## Creating Connections Games
 * As a signed-in user, I want to be able to create my own Connections games.
-    * While on the /connections/new page:
+    * While on the `/connections/new` page:
         * I can create and submit a new Connections game
 
 ## Updating Connections Games
 * As a signed-in user, I want to be able to update my existing Connections games.
 * On the details page for a Connections game I own, I can click a button to be directed to the update page.
-    * While on the /connections/:connections_id/update page:
+    * While on the `/connections/:connections_id/update` page:
         * I can see a Connections form with fields pre-populated
             * So that I can easily make changes without need to re-create the game.
 
