@@ -61,3 +61,19 @@
 * On the `/connections/:connections_id` details page for a Connections game, I can click a button to show all comments associated with this game.
     * On each comment, I can see the username of whoever posted the comment as well as the comment body.
 * On the /users/:user_id/comments index page, I want to be able to see all comments by a specific user.
+
+## Creating comments
+* As a signed-in user, I want to be able to post comments for any existing Connections games.
+* On the `/connections/:connections_id` details page for a Connections game, I can click a button to access a create comment modal.
+    * Submitting the create comment modal will post a comment to the Connections game.
+
+## Updating comments
+* As a signed-in user, I want to be able to update comments for any existing Connections games.
+* Any place my comment is displayed will have a button that opens an update comment modal.
+    * The update comment modal will have fields pre-populated
+    * Clicking submit on the modal will change the existing comment
+
+## Deleting comments
+* As a signed-in user, I want to be able to delete comments for any existing Connections games.
+* Any place my comment is displayed will have a button that opens a delete confirmation modal.
+    * Clicking submit on the modal will permanently delete the existing comment
