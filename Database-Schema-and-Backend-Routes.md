@@ -41,3 +41,19 @@
 
 `DELETE /api/connections/:connections_id`
 * Deletes a Connections game
+
+### Comments
+`GET /api/comments`
+* Returns the information for all comments
+
+`GET /api/comments/:comment_id`
+* Returns the detailed information for one comment
+
+`POST /api/comments
+* Creates a new comment
+
+`PUT /api/comments/:comment_id`
+* Updates the information for one comment
+
+`DELETE /api/comments/:comment_id`
+* Deletes a comment
