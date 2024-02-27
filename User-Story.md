@@ -33,9 +33,9 @@
 
 ## Viewing Connections Games
 * As an unregistered and unauthorized user, I want to be see any existing Connections games
-    * While on the `/connections` page:
+    * While on the `/connections` index page:
         * I can view titles and links to all created Connections games.
-    * While on the `/connections/:connections_id` page:
+    * While on the `/connections/:connections_id` details page:
         * I can see and play the Connections game itself
 
 ## Creating Connections Games
