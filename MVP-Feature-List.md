@@ -16,6 +16,9 @@
 * Logged-in users can create and delete their likes.
 
 ## Bonus Features
-* Search
-* Leaderboard
+## 5. Search
+* Logged-in/Logged-out users can utilize a search bar to find a filtered list of Connections games
+
+## 6. Leaderboard
+* Logged-in/Logged-out users can see the number of games completed by each user, in descending order
 
