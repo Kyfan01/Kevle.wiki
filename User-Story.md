@@ -45,12 +45,12 @@
 
 ## Updating Connections Games
 * As a signed-in user, I want to be able to update my existing Connections games.
-* On the details page for a Connections game I own, I can click a button to be directed to the update page.
+* On the `/connections/:connections_id` details page for a Connections game I own, I can click a button to be directed to the update page.
     * While on the `/connections/:connections_id/update` page:
         * I can see a Connections form with fields pre-populated
             * So that I can easily make changes without need to re-create the game.
 
 ## Deleting Connections Games
 * As a signed-in user, I want to be able to delete my existing Connections games.
-* On the details page for a Connections game I own, I can click a button to recieve a delete confirmation.
+* On the `/connections/:connections_id` details page for a Connections game I own, I can click a button to recieve a delete confirmation.
     * When I confirm the delete, I want to permanently delete a Connections game I have posted.
