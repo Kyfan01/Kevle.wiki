@@ -32,7 +32,7 @@
 * Connections games are based on the British game show Only Connect and the NYT Connections games.
 
 ## Viewing Connections Games
-* As an unregistered and unauthorized user, I want to be see any existing Connections games
+* As any signed-in or unauthorized user, I want to be see any existing Connections games
     * While on the `/connections` index page:
         * I can view titles and links to all created Connections games.
     * While on the `/connections/:connections_id` details page:
@@ -54,3 +54,10 @@
 * As a signed-in user, I want to be able to delete my existing Connections games.
 * On the `/connections/:connections_id` details page for a Connections game I own, I can click a button to recieve a delete confirmation.
     * When I confirm the delete, I want to permanently delete a Connections game I have posted.
+
+# Comments
+## Viewing comments
+* As any signed-in or unauthorized user, I want to be able to see comments for any existing Connections games.
+* On the `/connections/:connections_id` details page for a Connections game, I can click a button to show all comments associated with this game.
+    * On each comment, I can see the username of whoever posted the comment as well as the comment body.
+* On the /users/:user_id/comments index page, I want to be able to see all comments by a specific user.
