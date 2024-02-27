@@ -27,3 +27,30 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying Tracks.
             * So that I can easily log out to keep my information secure.
+
+# Connections
+* Connections games are based on the British game show Only Connect and the NYT Connections games.
+
+## Viewing Connections Games
+* As an unregistered and unauthorized user, I want to be see any existing Connections games
+    * While on the /connections page:
+        * I can view titles and links to all created Connections games.
+    * While on the /connections/:connections_id page:
+        * I can see and play the Connections game itself
+
+## Creating Connections Games
+* As a signed-in user, I want to be able to create my own Connections games.
+    * While on the /connections/new page:
+        * I can create and submit a new Connections game
+
+## Updating Connections Games
+* As a signed-in user, I want to be able to update my existing Connections games.
+* On the details page for a Connections game I own, I can click a button to be directed to the update page.
+    * While on the /connections/:connections_id/update page:
+        * I can see a Connections form with fields pre-populated
+            * So that I can easily make changes without need to re-create the game.
+
+## Deleting Connections Games
+* As a signed-in user, I want to be able to delete my existing Connections games.
+* On the details page for a Connections game I own, I can click a button to recieve a delete confirmation.
+    * When I confirm the delete, I want to permanently delete a Connections game I have posted.
