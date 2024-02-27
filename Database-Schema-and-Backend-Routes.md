@@ -49,7 +49,7 @@
 `GET /api/comments/:comment_id`
 * Returns the detailed information for one comment
 
-`POST /api/comments
+`POST /api/comments`
 * Creates a new comment
 
 `PUT /api/comments/:comment_id`
